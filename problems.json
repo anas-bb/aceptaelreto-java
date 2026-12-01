@@ -1,0 +1,42 @@
+[
+  {
+    "number": 100,
+    "title": "Constante de Kaprekar",
+    "url": "https://aceptaelreto.com/problem/statement.php?id=100",
+    "language": "Java",
+    "status": "Accepted",
+    "resolved_date": null,
+    "folder": "0100-constante-de-kaprekar",
+    "file": "Solution.java"
+  },
+  {
+    "number": 116,
+    "title": "¡Hola mundo!",
+    "url": "https://aceptaelreto.com/problem/statement.php?id=116",
+    "language": "Java",
+    "status": "Accepted",
+    "resolved_date": null,
+    "folder": "0116-hola-mundo",
+    "file": "HolaMundo.java"
+  },
+  {
+    "number": 148,
+    "title": "Nochevieja",
+    "url": "https://aceptaelreto.com/problem/statement.php?id=148",
+    "language": "Java",
+    "status": "Accepted",
+    "resolved_date": null,
+    "folder": "0148-nochevieja",
+    "file": "ddd.java"
+  },
+  {
+    "number": 650,
+    "title": "Oferta 3x2",
+    "url": "https://aceptaelreto.com/problem/statement.php?id=650",
+    "language": "Java",
+    "status": "Accepted",
+    "resolved_date": null,
+    "folder": "0650-oferta-3x2",
+    "file": "TresPorDos.java"
+  }
+]

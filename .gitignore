@@ -1,0 +1,15 @@
+# Java compiled output
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
