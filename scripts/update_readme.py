@@ -21,15 +21,14 @@ def main() -> None:
     total = f"{solved}"
 
     rows = [
-        "| Nº | Título | Enunciado | Lenguaje | Estado | Fecha de resolución |",
-        "|---:|---|---|---|---|---|",
+        "| No. | Official title | Statement | Language | Status |",
+        "|---:|---|---|---|---|",
     ]
     for problem in problems:
         number = f"{problem['number']:04d}"
-        date = problem["resolved_date"] or "—"
         rows.append(
-            f"| {number} | {problem['title']} | [Enunciado]({problem['url']}) | "
-            f"{problem['language']} | {problem['status']} | {date} |"
+            f"| {number} | {problem['title']} | [Statement]({problem['url']}) | "
+            f"{problem['language']} | {problem['status']} |"
         )
 
     readme = README.read_text(encoding="utf-8")

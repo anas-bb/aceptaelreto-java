@@ -5,7 +5,6 @@
     "url": "https://aceptaelreto.com/problem/statement.php?id=100",
     "language": "Java",
     "status": "Accepted",
-    "resolved_date": null,
     "folder": "0100-constante-de-kaprekar",
     "file": "Solution.java"
   },
@@ -15,7 +14,6 @@
     "url": "https://aceptaelreto.com/problem/statement.php?id=116",
     "language": "Java",
     "status": "Accepted",
-    "resolved_date": null,
     "folder": "0116-hola-mundo",
     "file": "HolaMundo.java"
   },
@@ -25,7 +23,6 @@
     "url": "https://aceptaelreto.com/problem/statement.php?id=148",
     "language": "Java",
     "status": "Accepted",
-    "resolved_date": null,
     "folder": "0148-nochevieja",
     "file": "ddd.java"
   },
@@ -35,7 +32,6 @@
     "url": "https://aceptaelreto.com/problem/statement.php?id=650",
     "language": "Java",
     "status": "Accepted",
-    "resolved_date": null,
     "folder": "0650-oferta-3x2",
     "file": "TresPorDos.java"
   }
