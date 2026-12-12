@@ -16,11 +16,3 @@ Accepted problems confirmed by me: <!-- TOTAL_START -->
 | 0148 | Nochevieja | [Statement](https://aceptaelreto.com/problem/statement.php?id=148) | Java | Accepted |
 | 0650 | Oferta 3x2 | [Statement](https://aceptaelreto.com/problem/statement.php?id=650) | Java | Accepted |
 <!-- TABLE_END -->
-
-## Update the README
-
-Edit `problems.json`, then run this command from the repository root:
-
-```bash
-python scripts/update_readme.py
-```
