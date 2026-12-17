@@ -27,6 +27,24 @@
     "file": "ddd.java"
   },
   {
+    "number": 376,
+    "title": "Siete picos",
+    "url": "https://aceptaelreto.com/problem/statement.php?id=376",
+    "language": "Java",
+    "status": "Accepted",
+    "folder": "0376-siete-picos",
+    "file": "siete_picos.java"
+  },
+  {
+    "number": 485,
+    "title": "Senda pirenaica",
+    "url": "https://aceptaelreto.com/problem/statement.php?id=485",
+    "language": "Java",
+    "status": "Accepted",
+    "folder": "0485-senda-pirenaica",
+    "file": "senda_pirenaica.java"
+  },
+  {
     "number": 650,
     "title": "Oferta 3x2",
     "url": "https://aceptaelreto.com/problem/statement.php?id=650",
